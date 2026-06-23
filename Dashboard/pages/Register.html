@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+
+    <link rel="stylesheet" href="./../assets/CSS/all.min.css">
+    <link rel="stylesheet" href="./../assets/CSS/bootstap.css">
+    <link rel="stylesheet" href="./../assets/CSS/glopal.css">
+    <link rel="stylesheet" href="./../assets/CSS/Fonts.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container">
+    <a class="navbar-brand" href="#">
+      <img src="../assets/images/logo-83ae9fae.png"  width="130">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="Home.html">Home</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Ganna Mohamed
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="dashboard.html">Dashboard</a></li>
+            <li><a class="dropdown-item" href="Register.html">Create new user</a></li>
+            <li><a class="dropdown-item" href="#">Logout</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+   
+
+
+    
+        <div class="container">
+            <h1 class="text-center mt-4 text-light">Register</h1>
+            <form action="" method="post" class="w-25 m-auto">
+             <div class="form-group mb-4 Type">
+                <label for="Type" class="form-label text-light">Type:</label>
+              <select class="form-select form-select-lg mb-3" aria-label="Large select example" name="Type" id="Type" required="" >
+                <option value=""></option>
+                <option value="admin">Admin</option>
+                <option value="client">Client</option>
+                <option value="trader">Trader</option>
+              </select>
+             </div>
+              <div class="form-group mb-4 name">
+                     <label for="Name" class="form-label text-light">Name:</label>
+                     <input type="text" class="form-control" name="Name" id="Name" required=""> 
+                </div>
+                <div class="form-group mb-4 email">
+                        <label for="Email" class="form-label text-light">Email:</label>
+                        <input type="email" class="form-control" name="Email" id="Email" required="">
+                 </div> 
+                <div class="form-group mb-4 password">
+                        <label for="Password" class="form-label text-light">Password: </label>
+                        <input type="password" class="form-control" name="password" id="Password" required="">
+                 </div>
+                 <div class="form-group mb-4 gender">
+                        <label for="Gender" class="form-label text-light">Gender:</label>
+                        <select class="form-control" name="gender" id="Gender" required="">
+                            <option value=""></option>
+                            <option value="Male">Male</option>
+                            <option value="Female">Female</option>
+                         </select>
+                </div> 
+                <button type="submit" class="btn btn-success w-100">Register</button>
+            </form>
+        </div>
+     
+  
+
+  <script src="../assets/JS/bootstrap.js"></script>
+  <script src="../assets/JS/index.js"></script>
+
+</body>
+
+</html>

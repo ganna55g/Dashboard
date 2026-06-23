@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="./../assets/CSS/all.min.css">
+    <link rel="stylesheet" href="./../assets/CSS/bootstap.css">
+    <link rel="stylesheet" href="./../assets/CSS/glopal.css">
+    <link rel="stylesheet" href="./../assets/CSS/Fonts.css">
+
+</head>
+<body>
+     <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container">
+    <a class="navbar-brand" href="#">
+      <img src="../assets/images/logo-83ae9fae.png"  width="130">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="Home.html">Home</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Ganna Mohamed
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="dashboard.html">Dashboard</a></li>
+            <li><a class="dropdown-item" href="Register.html">Create new user</a></li>
+            <li><a class="dropdown-item" href="#">Logout</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+       <section id="Dashboard" class="py-4">
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-lg-3 mb-4">
+          <div class="item">
+            <div class="card text-center p-3 rounded-4">
+              <img src="../assets/images/default-8da67953.png" class="card-img-top m-auto"  style="width: 100px;"
+                data-bs-toggle="modal" data-bs-target="#editPhoto">
+              <div class="card-body">
+                <h5 class="card-title mb-4"><i class="fa-solid fa-pen-to-square text-info " data-bs-toggle="modal" data-bs-target="#Edit Name"></i>
+                  Ganna Mohamed</h5>
+                <div class="row mb-3">
+                  <div class="col-4">
+                    <div class="item d-flex align-items-center">
+                     <i class="fa-solid fa-pen-to-square text-info"></i>
+                      <h6 class="mb-0">Email :</h6>
+                    </div>
+                  </div>
+                  <div class="col-8">
+                    <div class="item text-start">
+                      <h6>ganna77@gmail.com</h6>
+                    </div>
+                  </div>
+                </div>
+                <div class="row mb-3">
+                  <div class="col-4">
+                    <div class="item d-flex align-items-center">
+                      <i class="fa-solid fa-pen-to-square text-info"></i>
+                      <h6 class="mb-0">Gender:</h6>
+                    </div>
+                  </div>
+                  <div class="col-8">
+                    <div class="item text-start">
+                      <h6>Female</h6>
+                    </div>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-4">
+                    <div class="item d-flex align-items-center">
+                     
+                      <h6 class="mb-0"><i class="fa-solid fa-pen-to-square text-info"></i>Password</h6>
+                    </div>
+                  </div>
+                  <div class="col-8">
+                    <div class="item text-start">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-9">
+          <div class="item bg-light rounded-4">
+            <div class="links py-4 px-3">
+              <ul class="nav nav-tabs mb-4" id="myTab" role="tablist">
+                <li class="nav-item" role="presentation">
+                  <button class="nav-link active" id="admins-tab" data-bs-toggle="tab" data-bs-target="#admins-tab-pane"
+                    type="button" role="tab" aria-controls="admins-tab-pane" aria-selected="true">Admins</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button class="nav-link" id="clients-tab" data-bs-toggle="tab" data-bs-target="#clients-tab-pane"
+                    type="button" role="tab" aria-controls="clients-tab-pane" aria-selected="false">Clients</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button class="nav-link" id="products-tab" data-bs-toggle="tab" data-bs-target="#products-tab-pane"
+                    type="button" role="tab" aria-controls="products-tab-pane" aria-selected="false">Products</button>
+                </li>
+              </ul>
+              <div class="tab-content" id="myTabContent">
+                <div class="tab-pane fade show active" id="admins-tab-pane" role="tabpanel" aria-labelledby="admins-tab"
+                  tabindex="0">
+                  <div class="row">
+                    <div class="col-lg-4 mb-3">
+                      <div class="item">
+                        <div class="card text-center p-3 rounded-4 bg-card border-0" style="background-color: #f49e7c">
+                          <img src="../assets/images/admin-73b4bb98.png" class="card-img-top m-auto"
+                            style="width: 100px;">
+                          <div class="card-body">
+                            <h5 class="card-title mb-4">Ahmed Mohamed</h5>
+                            <div class="row mb-3">
+                              <div class="col-4">
+                                <div class="item d-flex align-items-center">
+                                  <h6 class="mb-0">Email :</h6>
+                                </div>
+                              </div>
+                              <div class="col-8">
+                                <div class="item text-start">
+                                  <h6>am@gmail.com</h6>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="row mb-3">
+                              <div class="col-4">
+                                <div class="item d-flex align-items-center">
+                                  <h6 class="mb-0">Gender :</h6>
+                                </div>
+                              </div>
+                              <div class="col-8">
+                                <div class="item text-start">
+                                  <h6>Male</h6>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="buttons">
+                              <button class="btn btn-danger w-100">Ban</button>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-lg-4 mb-3">
+                      <div class="item">
+                        <div class="card text-center p-3 rounded-4 bg-card border-0" style="background-color: #f49e7c">
+                          <img src="../assets/images/admin-73b4bb98.png" class="card-img-top m-auto" 
+                            style="width: 100px;">
+                          <div class="card-body">
+                            <h5 class="card-title mb-4">Tamer Mohamed</h5>
+                            <div class="row mb-3">
+                              <div class="col-4">
+                                <div class="item d-flex align-items-center">
+                                  <h6 class="mb-0">Email :</h6>
+                                </div>
+                              </div>
+                              <div class="col-8">
+                                <div class="item text-start">
+                                  <h6>tm@gmail.com</h6>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="row mb-3">
+                              <div class="col-4">
+                                <div class="item d-flex align-items-center">
+                                  <h6 class="mb-0">Gender :</h6>
+                                </div>
+                              </div>
+                              <div class="col-8">
+                                <div class="item text-start">
+                                  <h6>Male</h6>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="buttons">
+                              <button class="btn btn-danger w-100">Ban</button>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-lg-4 mb-3">
+                      <div class="item">
+                        <div class="card text-center p-3 rounded-4 bg-card border-0" style="background-color: #f49e7c">
+                          <img src="../assets/images/admin-73b4bb98.png" class="card-img-top m-auto" 
+                            style="width: 100px;">
+                          <div class="card-body">
+                            <h5 class="card-title mb-4">Aya Ahmed</h5>
+                            <div class="row mb-3">
+                              <div class="col-4">
+                                <div class="item d-flex align-items-center">
+                                  <h6 class="mb-0">Email :</h6>
+                                </div>
+                              </div>
+                              <div class="col-8">
+                                <div class="item text-start">
+                                  <h6>aa@gmail.com</h6>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="row mb-3">
+                              <div class="col-4">
+                                <div class="item d-flex align-items-center">
+                                  <h6 class="mb-0">Gender :</h6>
+                                </div>
+                              </div>
+                              <div class="col-8">
+                                <div class="item text-start">
+                                  <h6>Female</h6>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="buttons">
+                              <button class="btn btn-danger w-100">Ban</button>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-lg-4 mb-3">
+                      <div class="item">
+                        <div class="card text-center p-3 rounded-4 bg-card border-0" style="background-color: #f49e7c">
+                          <img src="../assets/images/admin-73b4bb98.png" class="card-img-top m-auto" 
+                            style="width: 100px;">
+                          <div class="card-body">
+                            <h5 class="card-title mb-4">Shady Mohamed</h5>
+                            <div class="row mb-3">
+                              <div class="col-4">
+                                <div class="item d-flex align-items-center">
+                                  <h6 class="mb-0">Email :</h6>
+                                </div>
+                              </div>
+                              <div class="col-8">
+                                <div class="item text-start">
+                                  <h6>sm@gmail.com</h6>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="row mb-3">
+                              <div class="col-4">
+                                <div class="item d-flex align-items-center">
+                                  <h6 class="mb-0">Gender :</h6>
+                                </div>
+                              </div>
+                              <div class="col-8">
+                                <div class="item text-start">
+                                  <h6>Male</h6>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="buttons">
+                              <button class="btn btn-danger w-100">Ban</button>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-lg-4 mb-3">
+                      <div class="item">
+                        <div class="card text-center p-3 rounded-4 bg-card border-0" style="background-color: #f49e7c">
+                          <img src="../assets/images/admin-73b4bb98.png" class="card-img-top m-auto" 
+                            style="width: 100px;">
+                          <div class="card-body">
+                            <h5 class="card-title mb-4">Amal Mohamed</h5>
+                            <div class="row mb-3">
+                              <div class="col-4">
+                                <div class="item d-flex align-items-center">
+                                  <h6 class="mb-0">Email :</h6>
+                                </div>
+                              </div>
+                              <div class="col-8">
+                                <div class="item text-start">
+                                  <h6>amal@gmail.com</h6>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="row mb-3">
+                              <div class="col-4">
+                                <div class="item d-flex align-items-center">
+                                  <h6 class="mb-0">Gender :</h6>
+                                </div>
+                              </div>
+                              <div class="col-8">
+                                <div class="item text-start">
+                                  <h6>Female</h6>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="buttons">
+                              <button class="btn btn-danger w-100">Ban</button>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="tab-pane fade" id="clients-tab-pane" role="tabpanel" aria-labelledby="clients-tab"
+                  tabindex="0">
+                  <div class="row">
+                    <div class="col-lg-4 mb-3">
+                      <div class="item">
+                        <div class="card text-center p-3 rounded-4 bg-card border-0" style="background-color: #f49e7c">
+                          <img src="../assets/images/client-d3d35e30.png" class="card-img-top m-auto" 
+                            style="width: 100px;">
+                          <div class="card-body">
+                            <h5 class="card-title mb-4">Mohamed Ahmed</h5>
+                            <div class="row mb-3">
+                              <div class="col-4">
+                                <div class="item d-flex align-items-center">
+                                  <h6 class="mb-0">Email :</h6>
+                                </div>
+                              </div>
+                              <div class="col-8">
+                                <div class="item text-start">
+                                  <h6>mohamed.ahmed@gmail.com</h6>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="row mb-3">
+                              <div class="col-4">
+                                <div class="item d-flex align-items-center">
+                                  <h6 class="mb-0">Gender :</h6>
+                                </div>
+                              </div>
+                              <div class="col-8">
+                                <div class="item text-start">
+                                  <h6>Male</h6>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="row mb-3">
+                              <div class="col-4">
+                                <div class="item d-flex align-items-center">
+                                  <h6 class="mb-0">Age :</h6>
+                                </div>
+                              </div>
+                              <div class="col-8">
+                                <div class="item text-start">
+                                  <h6>25</h6>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="row mb-3">
+                              <div class="col-4">
+                                <div class="item d-flex align-items-center">
+                                  <h6 class="mb-0">Job Title :</h6>
+                                </div>
+                              </div>
+                              <div class="col-8">
+                                <div class="item text-start">
+                                  <h6>Programmer</h6>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="buttons">
+                              <button class="btn btn-danger w-100">Ban</button>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-lg-4 mb-3">
+                      <div class="item">
+                        <div class="card text-center p-3 rounded-4 bg-card border-0" style="background-color: #f49e7c">
+                          <img src="../assets/images/client-d3d35e30.png" class="card-img-top m-auto" 
+                            style="width: 100px;">
+                          <div class="card-body">
+                            <h5 class="card-title mb-4">Mariam Mahmoud</h5>
+                            <div class="row mb-3">
+                              <div class="col-4">
+                                <div class="item d-flex align-items-center">
+                                  <h6 class="mb-0">Email :</h6>
+                                </div>
+                              </div>
+                              <div class="col-8">
+                                <div class="item text-start">
+                                  <h6>mariam.mahmoud@gmail.com</h6>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="row mb-3">
+                              <div class="col-4">
+                                <div class="item d-flex align-items-center">
+                                  <h6 class="mb-0">Gender :</h6>
+                                </div>
+                              </div>
+                              <div class="col-8">
+                                <div class="item text-start">
+                                  <h6>Female</h6>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="row mb-3">
+                              <div class="col-4">
+                                <div class="item d-flex align-items-center">
+                                  <h6 class="mb-0">Age :</h6>
+                                </div>
+                              </div>
+                              <div class="col-8">
+                                <div class="item text-start">
+                                  <h6>25</h6>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="row mb-3">
+                              <div class="col-4">
+                                <div class="item d-flex align-items-center">
+                                  <h6 class="mb-0">Job Title :</h6>
+                                </div>
+                              </div>
+                              <div class="col-8">
+                                <div class="item text-start">
+                                  <h6>Teacher</h6>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="buttons">
+                              <button class="btn btn-danger w-100">Ban</button>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-lg-4 mb-3">
+                      <div class="item">
+                        <div class="card text-center p-3 rounded-4 bg-card border-0" style="background-color: #f49e7c">
+                          <img src="../assets/images/client-d3d35e30.png" class="card-img-top m-auto" 
+                            style="width: 100px;">
+                          <div class="card-body">
+                            <h5 class="card-title mb-4">Ahmed Elsayed</h5>
+                            <div class="row mb-3">
+                              <div class="col-4">
+                                <div class="item d-flex align-items-center">
+                                  <h6 class="mb-0">Email :</h6>
+                                </div>
+                              </div>
+                              <div class="col-8">
+                                <div class="item text-start">
+                                  <h6>ahmed.elsayed@gmail.com</h6>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="row mb-3">
+                              <div class="col-4">
+                                <div class="item d-flex align-items-center">
+                                  <h6 class="mb-0">Gender :</h6>
+                                </div>
+                              </div>
+                              <div class="col-8">
+                                <div class="item text-start">
+                                  <h6>Male</h6>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="row mb-3">
+                              <div class="col-4">
+                                <div class="item d-flex align-items-center">
+                                  <h6 class="mb-0">Age :</h6>
+                                </div>
+                              </div>
+                              <div class="col-8">
+                                <div class="item text-start">
+                                  <h6>25</h6>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="row mb-3">
+                              <div class="col-4">
+                                <div class="item d-flex align-items-center">
+                                  <h6 class="mb-0">Job Title :</h6>
+                                </div>
+                              </div>
+                              <div class="col-8">
+                                <div class="item text-start">
+                                  <h6>Doctor</h6>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="buttons">
+                              <button class="btn btn-danger w-100">Ban</button>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-lg-4 mb-3">
+                      <div class="item">
+                        <div class="card text-center p-3 rounded-4 bg-card border-0" style="background-color: #f49e7c">
+                          <img src="../assets/images/client-d3d35e30.png" class="card-img-top m-auto" 
+                            style="width: 100px;">
+                          <div class="card-body">
+                            <h5 class="card-title mb-4">Fatma Hassan</h5>
+                            <div class="row mb-3">
+                              <div class="col-4">
+                                <div class="item d-flex align-items-center">
+                                  <h6 class="mb-0">Email :</h6>
+                                </div>
+                              </div>
+                              <div class="col-8">
+                                <div class="item text-start">
+                                  <h6>fatma.hassan@gmail.com</h6>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="row mb-3">
+                              <div class="col-4">
+                                <div class="item d-flex align-items-center">
+                                  <h6 class="mb-0">Gender :</h6>
+                                </div>
+                              </div>
+                              <div class="col-8">
+                                <div class="item text-start">
+                                  <h6>Female</h6>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="row mb-3">
+                              <div class="col-4">
+                                <div class="item d-flex align-items-center">
+                                  <h6 class="mb-0">Age :</h6>
+                                </div>
+                              </div>
+                              <div class="col-8">
+                                <div class="item text-start">
+                                  <h6>25</h6>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="row mb-3">
+                              <div class="col-4">
+                                <div class="item d-flex align-items-center">
+                                  <h6 class="mb-0">Job Title :</h6>
+                                </div>
+                              </div>
+                              <div class="col-8">
+                                <div class="item text-start">
+                                  <h6>HR Specialist</h6>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="buttons">
+                              <button class="btn btn-danger w-100">Ban</button>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-lg-4 mb-3">
+                      <div class="item">
+                        <div class="card text-center p-3 rounded-4 bg-card border-0" style="background-color: #f49e7c">
+                          <img src="..//assets/images/client-d3d35e30.png" class="card-img-top m-auto" 
+                            style="width: 100px;">
+                          <div class="card-body">
+                            <h5 class="card-title mb-4">Karim Mohamed</h5>
+                            <div class="row mb-3">
+                              <div class="col-4">
+                                <div class="item d-flex align-items-center">
+                                  <h6 class="mb-0">Email :</h6>
+                                </div>
+                              </div>
+                              <div class="col-8">
+                                <div class="item text-start">
+                                  <h6>karim.mohamed@gmail.com</h6>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="row mb-3">
+                              <div class="col-4">
+                                <div class="item d-flex align-items-center">
+                                  <h6 class="mb-0">Gender :</h6>
+                                </div>
+                              </div>
+                              <div class="col-8">
+                                <div class="item text-start">
+                                  <h6>Male</h6>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="row mb-3">
+                              <div class="col-4">
+                                <div class="item d-flex align-items-center">
+                                  <h6 class="mb-0">Age :</h6>
+                                </div>
+                              </div>
+                              <div class="col-8">
+                                <div class="item text-start">
+                                  <h6>25</h6>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="row mb-3">
+                              <div class="col-4">
+                                <div class="item d-flex align-items-center">
+                                  <h6 class="mb-0">Job Title :</h6>
+                                </div>
+                              </div>
+                              <div class="col-8">
+                                <div class="item text-start">
+                                   <h6>Graphic Designer</h6>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                            <div class="buttons">
+                              <button class="btn btn-danger w-100">Ban</button>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                 <div class="tab-pane fade" id="products-tab-pane" role="tabpanel" aria-labelledby="products-tab"
+                  tabindex="0">
+                  <div class="table-responsive">
+                    
+                    <table class="table table-info table-striped table-hover rounded-3">
+                      <thead>
+                        <tr>
+                          <th scope="col">#</th>
+                          <th scope="col">title</th>
+                          <th scope="col">price</th>
+                          <th scope="col">quantity</th>
+                          <th scope="col">status</th>
+                          <th scope="col">created_at</th>
+                          <th scope="col">Options</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <th>1</th>
+                          <td>Nike Air Max 270</td>
+                          <td>5200</td>
+                          <td>15</td>
+                          <td><span class="badge text-bg-success">Available</span></td>
+                          <td>2026-06-10</td>
+                          <td>
+                            <div class="buttons">
+                              <button class="btn btn-info text-light me-2" data-bs-toggle="modal"
+                                data-bs-target="#editProduct">Edit</button>
+                              <button class="btn btn-danger" onclick="deleteProduct()">Delete</button>
+                            </div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <th>2</th>
+                          <td>Adidas Ultraboost 5</td>
+                          <td>6800</td>
+                          <td>8</td>
+                          <td><span class="badge text-bg-success">Available</span></td>
+                          <td>2026-06-9</td>
+                          <td>
+                            <div class="buttons">
+                              <button class="btn btn-info text-light me-2" data-bs-toggle="modal"
+                                data-bs-target="#editProduct">Edit</button>
+                              <button class="btn btn-danger" onclick="deleteProduct()">Delete</button>
+                            </div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <th>3</th>
+                          <td>Puma RS-X</td>
+                          <td>4300</td>
+                          <td>12</td>
+                          <td><span class="badge text-bg-success">Available</span></td>
+                          <td>2026-06-8</td>
+                          <td>
+                            <div class="buttons">
+                              <button class="btn btn-info text-light me-2" data-bs-toggle="modal"
+                                data-bs-target="#editProduct">Edit</button>
+                              <button class="btn btn-danger" onclick="deleteProduct()">Delete</button>
+                            </div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <th>4</th>
+                          <td>New Balance 574</td>
+                          <td>3900</td>
+                          <td>0</td>
+                          <td><span class="badge text-bg-danger">Out of stock</span></td>
+                          <td>2026-06-7</td>
+                          <td>
+                            <div class="buttons">
+                              <button class="btn btn-info text-light me-2" data-bs-toggle="modal"
+                                data-bs-target="#editProduct">Edit</button>
+                              <button class="btn btn-danger" onclick="deleteProduct()">Delete</button>
+                            </div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <th>5</th>
+                          <td>Skechers Go Walk 7</td>
+                          <td>3100</td>
+                          <td>20</td>
+                          <td><span class="badge text-bg-success">Available</span></td>
+                          <td>2026-06-6</td>
+                          <td>
+                            <div class="buttons">
+                              <button class="btn btn-info text-light me-2" data-bs-toggle="modal"
+                                data-bs-target="#editProduct">Edit</button>
+                              <button class="btn btn-danger" onclick="deleteProduct()">Delete</button>
+                            </div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <th>6</th>
+                          <td>Nike Revolution 8</td>
+                          <td>2800</td>
+                          <td>25</td>
+                          <td><span class="badge text-bg-success">Available</span></td>
+                          <td>2026-06-5</td>
+                          <td>
+                            <div class="buttons">
+                              <button class="btn btn-info text-light me-2" data-bs-toggle="modal"
+                                data-bs-target="#editProduct">Edit</button>
+                              <button class="btn btn-danger" onclick="deleteProduct()">Delete</button>
+                            </div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <th>7</th>
+                          <td>Adidas Runfalcon 5</td>
+                          <td>2500</td>
+                          <td>18</td>
+                          <td><span class="badge text-bg-success">Available</span></td>
+                          <td>2026-06-4</td>
+                          <td>
+                            <div class="buttons">
+                              <button class="btn btn-info text-light me-2" data-bs-toggle="modal"
+                                data-bs-target="#editProduct">Edit</button>
+                              <button class="btn btn-danger" onclick="deleteProduct()">Delete</button>
+                            </div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <th>8</th>
+                          <td>Converse Chuck Taylor</td>
+                          <td>3500</td>
+                          <td>0</td>
+                          <td><span class="badge text-bg-danger">Out of stock</span></td>
+                          <td>2026-06-3</td>
+                          <td>
+                            <div class="buttons">
+                              <button class="btn btn-info text-light me-2" data-bs-toggle="modal"
+                                data-bs-target="#editProduct">Edit</button>
+                              <button class="btn btn-danger" onclick="deleteProduct()">Delete</button>
+                            </div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <th>9</th>
+                          <td>Vans Old Skool</td>
+                          <td>3300</td>
+                          <td>10</td>
+                          <td><span class="badge text-bg-success">Available</span></td>
+                          <td>2026-06-2</td>
+                          <td>
+                            <div class="buttons">
+                              <button class="btn btn-info text-light me-2" data-bs-toggle="modal"
+                                data-bs-target="#editProduct">Edit</button>
+                              <button class="btn btn-danger" onclick="deleteProduct()">Delete</button>
+                            </div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <th>10</th>
+                          <td>Under Armour Charged Assert</td>
+                          <td>4700</td>
+                          <td>7</td>
+                          <td><span class="badge text-bg-success">Available</span></td>
+                          <td>2026-06-1</td>
+                          <td>
+                            <div class="buttons">
+                              <button class="btn btn-info text-light me-2" data-bs-toggle="modal"
+                                data-bs-target="#editProduct">Edit</button>
+                              <button class="btn btn-danger" onclick="deleteProduct()">Delete</button>
+                            </div>
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+<!-- Modal edit name -->
+<div class="modal fade" id="Edit Name" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Edit Name</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form action="">
+          <form-group>
+            <input type="text" >
+          </form-group>        </form>
+      </div>
+
+    </div>
+  </div>
+</div>
+  
+    
+     <script src="../assets/JS/bootstrap.js"></script>  
+     <script src="../assets/JS/index.js"></script>    
+
+</body>
+</html>

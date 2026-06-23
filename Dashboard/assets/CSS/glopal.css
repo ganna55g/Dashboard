@@ -1,0 +1,18 @@
+body {
+background: #232526;
+background: -webkit-linear-gradient(to right, #414345, #232526);
+background: linear-gradient(to right, #414345, #232526); 
+  font-family: "Oswald", sans-serif;
+}
+
+.links .card {
+    background-color: #F49E7C;
+}
+
+.nav-tabs .nav-link {
+    color: #000;
+}
+
+.nav-tabs .nav-link.active {
+    color: #F49E7C;
+}
