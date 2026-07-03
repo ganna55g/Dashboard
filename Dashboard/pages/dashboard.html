@@ -48,12 +48,12 @@
               <img src="../assets/images/default-8da67953.png" class="card-img-top m-auto"  style="width: 100px;"
                 data-bs-toggle="modal" data-bs-target="#editPhoto">
               <div class="card-body">
-                <h5 class="card-title mb-4"><i class="fa-solid fa-pen-to-square text-info "></i>
+                <h5 class="card-title mb-4"><i class="fa-solid fa-pen-to-square text-info" data-bs-toggle="modal" data-bs-target="#editName"></i>
                   Ganna Mohamed</h5>
                 <div class="row mb-3">
                   <div class="col-4">
                     <div class="item d-flex align-items-center">
-                     <i class="fa-solid fa-pen-to-square text-info"></i>
+                     <i class="fa-solid fa-pen-to-square text-info" data-bs-toggle="modal" data-bs-target="#editEmail"></i>
                       <h6 class="mb-0">Email :</h6>
                     </div>
                   </div>
@@ -66,7 +66,7 @@
                 <div class="row mb-3">
                   <div class="col-4">
                     <div class="item d-flex align-items-center">
-                      <i class="fa-solid fa-pen-to-square text-info"></i>
+                      <i class="fa-solid fa-pen-to-square text-info" data-bs-toggle="modal" data-bs-target="#editGender"></i>
                       <h6 class="mb-0">Gender:</h6>
                     </div>
                   </div>
@@ -80,7 +80,7 @@
                   <div class="col-4">
                     <div class="item d-flex align-items-center">
                      
-                      <h6 class="mb-0"><i class="fa-solid fa-pen-to-square text-info"></i>Password</h6>
+                      <h6 class="mb-0"><i class="fa-solid fa-pen-to-square text-info" data-bs-toggle="modal" data-bs-target="#editPassword"></i>Password</h6>
                     </div>
                   </div>
                   <div class="col-8">
@@ -647,7 +647,7 @@
                           <td>
                             <div class="buttons">
                               <button class="btn btn-info text-light me-2">Edit</button>
-                              <button class="btn btn-danger">Delete</button>
+                              <button class="btn btn-danger" onclick="deleteProduct()">Delete</button>
                             </div>
                           </td>
                         </tr>
@@ -661,7 +661,7 @@
                           <td>
                             <div class="buttons">
                               <button class="btn btn-info text-light me-2">Edit</button>
-                              <button class="btn btn-danger">Delete</button>
+                              <button class="btn btn-danger" onclick="deleteProduct()">Delete</button>
                             </div>
                           </td>
                         </tr>
@@ -675,7 +675,7 @@
                           <td>
                            <div class="buttons">
                               <button class="btn btn-info text-light me-2">Edit</button>
-                              <button class="btn btn-danger">Delete</button>
+                              <button class="btn btn-danger"onclick="deleteProduct()">Delete</button>
                             </div>
                           </td>
                         </tr>
@@ -689,7 +689,7 @@
                           <td>
                             <div class="buttons">
                               <button class="btn btn-info text-light me-2">Edit</button>
-                              <button class="btn btn-danger">Delete</button>
+                              <button class="btn btn-danger"onclick="deleteProduct()">Delete</button>
                             </div>
                           </td>
                         </tr>
@@ -703,7 +703,7 @@
                           <td>
                              <div class="buttons">
                               <button class="btn btn-info text-light me-2">Edit</button>
-                              <button class="btn btn-danger">Delete</button>
+                              <button class="btn btn-danger"onclick="deleteProduct()">Delete</button>
                             </div>
                           </td>
                         </tr>
@@ -717,7 +717,7 @@
                           <td>
                             <div class="buttons">
                               <button class="btn btn-info text-light me-2">Edit</button>
-                              <button class="btn btn-danger">Delete</button>
+                              <button class="btn btn-danger"onclick="deleteProduct()">Delete</button>
                             </div>
                           </td>
                         </tr>
@@ -731,7 +731,7 @@
                           <td>
                             <div class="buttons">
                               <button class="btn btn-info text-light me-2">Edit</button>
-                              <button class="btn btn-danger">Delete</button>
+                              <button class="btn btn-danger"onclick="deleteProduct()">Delete</button>
                             </div>
                           </td>
                         </tr>
@@ -745,7 +745,7 @@
                           <td>
                             <div class="buttons">
                               <button class="btn btn-info text-light me-2">Edit</button>
-                              <button class="btn btn-danger">Delete</button>
+                              <button class="btn btn-danger"onclick="deleteProduct()">Delete</button>
                             </div>
                           </td>
                         </tr>
@@ -759,7 +759,7 @@
                           <td>
                              <div class="buttons">
                               <button class="btn btn-info text-light me-2">Edit</button>
-                              <button class="btn btn-danger">Delete</button>
+                              <button class="btn btn-danger"onclick="deleteProduct()">Delete</button>
                             </div>
                           </td>
                         </tr>
@@ -773,7 +773,7 @@
                           <td>
                             <div class="buttons">
                               <button class="btn btn-info text-light me-2">Edit</button>
-                              <button class="btn btn-danger">Delete</button>
+                              <button class="btn btn-danger"onclick="deleteProduct()">Delete</button>
                             </div>
                           </td>
                         </tr>
@@ -790,7 +790,147 @@
   </section>
 
 
-    
+  
+  <!-- EditPhoto Modal -->
+  <div class="modal fade" id="editPhoto" tabindex="-1" aria-labelledby="editPhotoLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="editPhotoLabel">Edit Photo</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form>
+            <div class="form-group mb-3">
+              <label for="Photo" class="mb-2">Photo :</label>
+              <input type="text" class="form-control" name="photo" id="Photo">
+            </div>
+            <button class="btn btn-info d-block ms-auto text-light">Edit</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EditName Modal -->
+  <div class="modal fade" id="editName" tabindex="-1" aria-labelledby="editNameLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="editNameLabel">Edit Name</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form>
+            <div class="form-group mb-3">
+              <label for="Name" class="mb-2">Name :</label>
+              <input type="text" class="form-control" name="name" id="Name">
+            </div>
+            <button class="btn btn-info d-block ms-auto text-light">Edit</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EditEmail Modal -->
+  <div class="modal fade" id="editEmail" tabindex="-1" aria-labelledby="editEmailLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="editEmailLabel">Edit Email</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form>
+            <div class="form-group mb-3">
+              <label for="Email" class="mb-2">Email :</label>
+              <input type="email" class="form-control" name="email" id="Email">
+            </div>
+            <button class="btn btn-info d-block ms-auto text-light">Edit</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EditGender Modal -->
+  <div class="modal fade" id="editGender" tabindex="-1" aria-labelledby="editGenderLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="editGenderLabel">Edit Gender</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form>
+            <div class="form-group mb-3">
+              <label for="Gender" class="mb-2">Gender :</label>
+              <select class="form-control" name="gender" id="Gender">
+                <option value="" selected hidden></option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+              </select>
+            </div>
+            <button class="btn btn-info d-block ms-auto text-light">Edit</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EditPassword Modal -->
+  <div class="modal fade" id="editPassword" tabindex="-1" aria-labelledby="editPasswordLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="editPasswordLabel">Edit Password</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form>
+            <div class="form-group mb-3">
+              <label for="Password" class="mb-2">Password :</label>
+              <input type="password" class="form-control" name="password" id="Password">
+
+            </div>
+            <button class="btn btn-info d-block ms-auto text-light">Edit</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EditProduct Modal -->
+  <div class="modal fade" id="editProduct" tabindex="-1" aria-labelledby="editProductLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="editProductLabel">Edit Product</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form>
+            <div class="form-group mb-3">
+              <label for="Title" class="mb-2">Title :</label>
+              <input type="text" class="form-control" name="title" id="Title">
+            </div>
+            <div class="form-group mb-3">
+              <label for="Price" class="mb-2">Price :</label>
+              <input type="number" class="form-control" name="price" id="Price">
+            </div>
+            <div class="form-group mb-3">
+              <label for="Quantity" class="mb-2">Quantity :</label>
+              <input type="number" class="form-control" name="quantity" id="Quantity">
+            </div>
+            <button class="btn btn-info d-block ms-auto text-light">Edit</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+     <script src="../assets/JS/sweet alert.js"></script>
      <script src="../assets/JS/bootstrap.js"></script>  
      <script src="../assets/JS/index.js"></script>    
 
